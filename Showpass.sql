@@ -1,0 +1,21 @@
+CREATE DATABASE IF NOT EXISTS showpass;
+
+USE showpass;
+
+-- TABLA EVENTOS
+
+CREATE TABLE IF NOT EXISTS eventos1 (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nombre VARCHAR(100),
+    fecha DATE,
+    descripcion VARCHAR(255)
+);
+
+-- TABLA USUARIOS
+
+CREATE TABLE IF NOT EXISTS usuarios1 (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nombre VARCHAR(100),
+    correo VARCHAR(100),
+    password VARCHAR(100)
+);
